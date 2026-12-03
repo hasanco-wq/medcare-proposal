@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Medcare Growth Packages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a warm paper page that reads as the next Medcare, not the current site. The hook sits beside a dark board where
+   one source becomes five. Then sample ads, one Medcare-blue band where the chat is tapped through (five colours only: paper, white, navy, Medcare blue, coral), a dark budget slider
+   over the three packages, and a browser frame holding a new homepage. Single light theme by choice: it is a brand piece. */
+:root {
+  color-scheme: light;
+  --sand: #f6f1e8;
+  --card: #ffffff;
+  --ink: #0f1d33;
+  --soft: #5b6475;
+  --line: #e4dccd;
+  --blue: #0e62ba;
+  --blue-deep: #093f86;
+  --coral: #ff5a36;
+  --coral-deep: #d63c19;
+  --night: #0f1d33;
+  --display: "Bricolage Grotesque", "Trebuchet MS", "Segoe UI", sans-serif;
+  --body: "Figtree", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--sand); color: var(--ink); font-family: var(--body); font-size: 1rem; line-height: 1.5; overflow-x: hidden; overflow-x: clip; }
+img { max-width: 100%; height: auto; display: block; }
+button { font: inherit; }
+[hidden] { display: none !important; }
+.wrap { max-width: 74rem; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: -0.035em; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.04; }
+.lede { margin: 0.9rem 0 0; max-width: 34rem; font-size: 1.15rem; color: var(--soft); }
+section, .packs { scroll-margin-top: 5.5rem; }
+
+/* ================= top ================= */
+.top { position: sticky; top: 0; z-index: 30; background: rgba(246, 241, 232, 0.9); -webkit-backdrop-filter: saturate(1.5) blur(14px); backdrop-filter: saturate(1.5) blur(14px); border-bottom: 1px solid transparent; transition: border-color 0.3s ease, box-shadow 0.3s ease; }
+.top.stuck { border-color: var(--line); box-shadow: 0 0.9rem 1.6rem -1.3rem rgba(15, 29, 51, 0.4); }
+.nav { display: flex; align-items: center; gap: 1.75rem; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.logo { height: 3.7rem; width: auto; transition: height 0.3s ease; }
+.top.stuck .logo { height: 2.9rem; }
+.links { display: flex; gap: 1.75rem; margin-left: auto; font-weight: 600; font-size: 0.95rem; }
+.links a { color: var(--ink); text-decoration: none; padding: 0.35rem 0; border-bottom: 2px solid transparent; transition: border-color 0.2s ease; }
+.links a:hover { border-color: var(--coral); }
+.links a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.btn.small { padding: 0.62rem 1.15rem; font-size: 0.92rem; box-shadow: none; }
+.kicker { margin: 0 0 1.1rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft); }
+.ticks { list-style: none; margin: 1.7rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; font-weight: 600; font-size: 0.95rem; }
+.ticks li { position: relative; padding-left: 1.75rem; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 0.1em; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--ink); }
+.ticks li::after { content: ""; position: absolute; left: 0.38rem; top: 0.48em; width: 0.5rem; height: 0.26rem; border-left: 2px solid #ffffff; border-bottom: 2px solid #ffffff; transform: rotate(-45deg); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 3rem; align-items: center; padding: 1.75rem 0 1rem; }
+h1 { font-size: clamp(2.5rem, 4.9vw, 4.2rem); line-height: 1.02; letter-spacing: -0.045em; }
+.hot { position: relative; color: var(--coral-deep); white-space: nowrap; }
+.hot svg { position: absolute; left: -2%; bottom: -0.16em; width: 104%; height: 0.26em; overflow: visible; }
+.hot path { fill: none; stroke: var(--coral); stroke-width: 5; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.1s 0.35s cubic-bezier(0.6, 0, 0.2, 1) backwards; }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+.sub { margin: 1.5rem 0 0; max-width: 31rem; font-size: 1.2rem; line-height: 1.5; color: var(--soft); }
+.sub b { color: var(--ink); font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.btn { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.95rem 1.5rem; border-radius: 999px; background: var(--coral-deep); color: #ffffff; font-weight: 700; font-size: 1.05rem; text-decoration: none; border: 0; cursor: pointer; box-shadow: 0 1rem 1.8rem -0.9rem rgba(214, 60, 25, 0.9); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 1.3rem 2.2rem -0.9rem rgba(214, 60, 25, 0.95); }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn.ghost:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+.btn:focus-visible, .tab:focus-visible, .tap:focus-visible, .mark:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.btn svg { width: 1.1rem; height: 1.1rem; }
+
+/* the board: one source, then five */
+.board { position: relative; color: #ffffff; border-radius: 2rem; padding: 1.4rem 1.4rem 1.5rem; background: radial-gradient(26rem 18rem at 100% 0%, rgba(14, 98, 186, 0.55), rgba(14, 98, 186, 0) 68%), var(--night); box-shadow: 0 2.6rem 4rem -2rem rgba(12, 24, 48, 0.6); }
+.tabs { display: inline-flex; padding: 0.28rem; border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14); }
+.tab { appearance: none; border: 0; background: transparent; color: #c7d3e6; font-weight: 700; font-size: 0.92rem; padding: 0.55rem 1rem; border-radius: 999px; cursor: pointer; transition: background 0.2s ease, color 0.2s ease; }
+.tab:hover { color: #ffffff; }
+.tab[aria-pressed="true"] { background: #ffffff; color: var(--ink); }
+.pipes { position: relative; margin-top: 1.3rem; display: grid; grid-template-columns: minmax(0, 12rem) minmax(2.5rem, 1fr) minmax(0, 8.5rem); align-items: center; }
+#pipes-cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.srcs { position: relative; grid-column: 1; list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.src { display: flex; align-items: center; gap: 0.55rem; padding: 0.55rem 0.7rem; border-radius: 0.9rem; font-weight: 600; font-size: 0.92rem; line-height: 1.2; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); transition: opacity 0.5s ease, background 0.5s ease, border-color 0.5s ease; }
+.src .ic { width: 1.7rem; height: 1.7rem; border-radius: 0.5rem; display: grid; place-items: center; flex: none; background: rgba(255, 255, 255, 0.16); font-family: var(--display); font-weight: 800; font-size: 0.95rem; transition: background 0.5s ease; }
+.src .ic svg { width: 1rem; height: 1rem; }
+.src.own { background: rgba(255, 90, 54, 0.18); border-color: rgba(255, 138, 102, 0.6); }
+.src.own .ic { background: var(--coral); }
+.board[data-mode="today"] .src.own { opacity: 0.32; background: transparent; border-style: dashed; border-color: rgba(255, 255, 255, 0.35); }
+.board[data-mode="today"] .src.own .ic { background: rgba(255, 255, 255, 0.16); }
+.board.dry .src.theirs { opacity: 0.45; }
+.hubcol { position: relative; grid-column: 3; display: grid; justify-items: center; gap: 0.7rem; text-align: center; }
+.hub { width: 100%; max-width: 8.5rem; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--blue); box-shadow: 0 0 0 0.45rem rgba(14, 98, 186, 0.3), 0 0 0 0.9rem rgba(14, 98, 186, 0.14); }
+.hub img { width: 76%; }
+.hubnote b { display: block; font-family: var(--display); font-size: 1.15rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+.hubnote small { display: block; margin-top: 0.15rem; font-size: 0.75rem; color: #a9b9d1; min-height: 1.1em; }
+.verdict { margin: 1.4rem 0 0; padding-top: 1.1rem; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 1.02rem; color: #c7d3e6; min-height: 4.2rem; }
+.verdict b { color: #ffffff; }
+
+/* ================= sample ads ================= */
+.block { margin-top: 5rem; }
+.ad-row { margin-top: 2.5rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; align-items: start; }
+.ad { background: var(--card); border-radius: 1.3rem; overflow: hidden; box-shadow: 0 0.1rem 0 rgba(15, 29, 51, 0.04), 0 2.2rem 3.2rem -1.9rem rgba(15, 29, 51, 0.45); transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ad:nth-child(1) { transform: rotate(-1.6deg); }
+.ad:nth-child(2) { transform: translateY(-1.1rem); }
+.ad:nth-child(3) { transform: rotate(1.6deg); }
+.ad:hover { transform: translateY(-0.5rem) rotate(0deg); }
+.ad header { display: flex; align-items: center; gap: 0.6rem; padding: 0.85rem 1rem 0.5rem; }
+.av { width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--blue); color: #ffffff; display: grid; place-items: center; font-family: var(--display); font-weight: 800; flex: none; }
+.ad header b { display: block; font-size: 0.92rem; line-height: 1.2; }
+.ad header small { display: block; font-size: 0.78rem; color: var(--soft); line-height: 1.2; }
+.ad-text { margin: 0; padding: 0 1rem 0.8rem; font-size: 0.95rem; line-height: 1.4; }
+.creative { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--night); }
+.creative .ph { width: 100%; height: 100%; object-fit: cover; }
+.creative::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(180deg, rgba(12, 24, 48, 0) 0%, rgba(12, 24, 48, 0.86) 72%); }
+.sig { position: absolute; z-index: 1; top: 0.8rem; left: 0.8rem; width: 5.4rem; padding: 0.3rem 0.45rem; border-radius: 0.65rem; background: var(--blue); box-shadow: 0 0.5rem 1rem -0.4rem rgba(12, 24, 48, 0.6); }
+.over { position: absolute; z-index: 1; left: 1rem; right: 1rem; bottom: 1rem; color: #ffffff; }
+.over strong { display: inline-block; padding: 0.3rem 0.65rem 0.36rem; border-radius: 0.55rem; background: var(--coral); color: #ffffff; font-family: var(--display); font-weight: 800; font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.08; letter-spacing: -0.03em; transform: rotate(-1.5deg); transform-origin: left bottom; }
+.over span { display: block; margin-top: 0.55rem; font-weight: 600; font-size: 0.98rem; line-height: 1.3; }
+.ad footer { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem 1rem 0.9rem; background: #f3f0ea; }
+.ad footer small { display: block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
+.ad footer b { display: block; font-size: 0.95rem; line-height: 1.25; }
+.cta { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; padding: 0.5rem 0.8rem; border-radius: 0.6rem; background: #e9e2d6; font-weight: 700; font-size: 0.85rem; }
+.cta svg { width: 1rem; height: 1rem; }
+.fineprint { margin: 1.6rem 0 0; font-size: 0.95rem; color: var(--soft); }
+
+/* ================= the chat, tapped through ================= */
+.live { margin-top: 5rem; border-radius: 2.25rem; color: #ffffff; padding: 3rem; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 2.5rem; align-items: center; overflow: hidden; background: linear-gradient(140deg, #0a56a6 0%, var(--blue) 65%); box-shadow: 0 2.6rem 4rem -2.2rem rgba(15, 29, 51, 0.6); }
+.live .lede { color: #d5e6f8; }
+.try { display: inline-flex; align-items: center; gap: 0.55rem; margin-top: 1.5rem; padding: 0.55rem 0.95rem; border-radius: 999px; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.28); font-weight: 700; font-size: 0.95rem; }
+.try i { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #ffffff; box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7); animation: ping 1.8s ease-out infinite; }
+@keyframes ping { to { box-shadow: 0 0 0 0.7rem rgba(255, 255, 255, 0); } }
+.again { margin-top: 1.25rem; background: #ffffff; color: var(--blue-deep); box-shadow: none; padding: 0.7rem 1.2rem; font-size: 0.95rem; }
+.again:hover { box-shadow: none; }
+.phones { display: grid; grid-template-columns: minmax(0, 17rem) auto minmax(0, 13.5rem); gap: 1.1rem; align-items: center; justify-content: center; }
+.who { display: block; margin-bottom: 0.7rem; text-align: center; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #cfe2f7; }
+.phone { position: relative; padding: 0.5rem; border-radius: 2.3rem; background: linear-gradient(160deg, #1d2d4d, #060d1c); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18) inset, 0 2.6rem 3.6rem -1.6rem rgba(3, 14, 38, 0.85); }
+.phone::before { content: ""; position: absolute; top: 0.9rem; left: 50%; width: 3.8rem; height: 1rem; margin-left: -1.9rem; border-radius: 999px; background: #060d1c; z-index: 2; }
+.screen { border-radius: 1.85rem; overflow: hidden; display: flex; flex-direction: column; height: 27rem; background: #efe7db; color: var(--ink); }
+.chat-top { display: flex; align-items: center; gap: 0.55rem; padding: 2.2rem 0.8rem 0.6rem; background: var(--night); color: #ffffff; flex: none; }
+.chat-top .av { width: 1.9rem; height: 1.9rem; background: #ffffff; color: var(--blue); font-size: 0.95rem; }
+.chat-top b { display: block; font-size: 0.82rem; line-height: 1.2; }
+.chat-top small { display: block; font-size: 0.7rem; opacity: 0.85; line-height: 1.2; }
+.msgs { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 0.45rem; padding: 0.75rem 0.65rem 0.9rem; font-size: 0.8rem; line-height: 1.35; scrollbar-width: none; }
+.msgs::-webkit-scrollbar { display: none; }
+.m { max-width: 88%; padding: 0.5rem 0.7rem; border-radius: 0.95rem; flex: none; animation: pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; }
+.m.them { align-self: flex-end; background: #d6e6fa; border-bottom-right-radius: 0.3rem; }
+.m.us { align-self: flex-start; background: #ffffff; border-bottom-left-radius: 0.3rem; box-shadow: 0 0.05rem 0.15rem rgba(15, 29, 51, 0.1); }
+.taps { display: grid; gap: 0.35rem; margin-top: 0.5rem; }
+.tap { appearance: none; width: 100%; padding: 0.5rem 0.6rem; border-radius: 0.6rem; border: 1px solid #b9d6f3; background: #f2f8ff; color: var(--blue); font-weight: 700; font-size: 0.8rem; cursor: pointer; transition: background 0.15s ease, transform 0.15s ease; }
+.tap:hover:not(:disabled) { background: #dcebfb; transform: translateY(-1px); }
+.tap:disabled { cursor: default; opacity: 0.45; }
+.tap.picked { opacity: 1; background: var(--blue); border-color: var(--blue); color: #ffffff; }
+.msgs.fresh .tap { animation: nudge 1.6s 1.2s ease-in-out 3; }
+@keyframes nudge { 50% { background: #cfe3fa; transform: scale(1.03); } }
+.typing { display: inline-flex; gap: 0.25rem; padding: 0.7rem 0.75rem; }
+.typing i { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: #9aa5b5; animation: blink 0.9s infinite; }
+.typing i:nth-child(2) { animation-delay: 0.15s; }
+.typing i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes blink { 50% { opacity: 0.25; transform: translateY(-2px); } }
+.sent { align-self: center; flex: none; margin-top: 0.3rem; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.4rem 0.8rem; border-radius: 999px; background: var(--blue); color: #ffffff; font-weight: 700; font-size: 0.76rem; animation: pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; }
+.sent.no { background: #5b6475; }
+@keyframes pop { from { opacity: 0; transform: translateY(0.5rem) scale(0.95); } }
+.hand { width: 3.2rem; height: 3.2rem; color: rgba(255, 255, 255, 0.75); }
+.lock { border-radius: 1.85rem; height: 22rem; padding: 2.5rem 0.7rem 0.9rem; display: flex; flex-direction: column; align-items: center; background: radial-gradient(14rem 10rem at 80% 0%, rgba(14, 98, 186, 0.6), rgba(14, 98, 186, 0) 70%), var(--night); color: #ffffff; }
+.lock time { font-family: var(--display); font-weight: 700; font-size: 2.7rem; line-height: 1; letter-spacing: -0.03em; }
+.lock .day { font-size: 0.78rem; opacity: 0.8; margin-top: 0.25rem; }
+.inbox { width: 100%; margin-top: auto; display: grid; gap: 0.45rem; }
+.note { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.6rem 0.65rem; border-radius: 1rem; background: rgba(255, 255, 255, 0.95); color: var(--ink); font-size: 0.76rem; line-height: 1.3; animation: drop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards; }
+.note .bell { width: 1.7rem; height: 1.7rem; border-radius: 0.5rem; display: grid; place-items: center; background: var(--blue); flex: none; }
+.note .bell svg { width: 0.95rem; height: 0.95rem; }
+.note b { display: block; font-size: 0.82rem; }
+.note small { display: block; color: var(--soft); font-size: 0.72rem; }
+.note.wait { background: transparent; border: 1px dashed rgba(255, 255, 255, 0.4); color: rgba(255, 255, 255, 0.8); justify-content: center; text-align: center; animation: none; }
+@keyframes drop { from { opacity: 0; transform: translateY(-1rem) scale(0.92); } }
+.phone.ring { animation: ring 0.5s ease-in-out 2; }
+@keyframes ring { 25% { transform: rotate(-2.2deg); } 75% { transform: rotate(2.2deg); } }
+
+/* ================= budget slider ================= */
+.dial { margin-top: 5rem; border-radius: 2.25rem; color: #ffffff; padding: 3rem; display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 3rem; align-items: center; background: radial-gradient(26rem 18rem at 100% 0%, rgba(14, 98, 186, 0.55), rgba(14, 98, 186, 0) 68%), var(--night); box-shadow: 0 2.6rem 4rem -2.2rem rgba(12, 24, 48, 0.7); }
+.dial label { display: block; margin-top: 1.5rem; font-weight: 700; color: #c7d3e6; }
+.range { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 2.6rem; margin: 0.3rem 0 0; background: transparent; cursor: grab; }
+.range:active { cursor: grabbing; }
+.range::-webkit-slider-runnable-track { height: 0.7rem; border-radius: 999px; background: linear-gradient(90deg, var(--coral) 0, var(--coral) var(--fill, 0%), rgba(255, 255, 255, 0.18) var(--fill, 0%), rgba(255, 255, 255, 0.18) 100%); }
+.range::-moz-range-track { height: 0.7rem; border-radius: 999px; background: rgba(255, 255, 255, 0.18); }
+.range::-moz-range-progress { height: 0.7rem; border-radius: 999px; background: var(--coral); }
+.range::-webkit-slider-thumb { -webkit-appearance: none; width: 2.3rem; height: 2.3rem; margin-top: -0.8rem; border-radius: 50%; background: #ffffff; border: 0.45rem solid var(--coral); box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.4); }
+.range::-moz-range-thumb { width: 1.4rem; height: 1.4rem; border-radius: 50%; background: #ffffff; border: 0.45rem solid var(--coral); box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.4); }
+.range:focus-visible { outline: 3px solid #9fd9ff; outline-offset: 4px; border-radius: 999px; }
+.marks { position: relative; height: 2.2rem; margin-top: 0.1rem; }
+.mark { position: absolute; top: 0; appearance: none; border: 0; background: transparent; color: #a9b9d1; font-weight: 700; font-size: 0.9rem; padding: 0.3rem 0.2rem; cursor: pointer; }
+.mark:hover, .mark.on { color: #ffffff; }
+.mark:nth-child(1) { left: 0; }
+.mark:nth-child(2) { left: 40%; transform: translateX(-50%); }
+.mark:nth-child(3) { right: 0; }
+.out { margin-top: 1.4rem; }
+.out .big { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(3.6rem, 7vw, 5.6rem); line-height: 0.92; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+.out .cap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.5rem; font-weight: 600; font-size: 1.1rem; }
+.out .cap em, .unit em { font-style: normal; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 999px; }
+.out .cap em { background: rgba(255, 255, 255, 0.16); color: #dbe6f5; }
+.facts { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.45rem; color: #c7d3e6; font-variant-numeric: tabular-nums; }
+.facts b { color: #ffffff; }
+.field { min-width: 0; }
+.field p { margin: 0 0 0.9rem; font-weight: 600; color: #c7d3e6; }
+#dots { display: block; width: 100%; height: 19rem; }
+
+/* ================= packages ================= */
+.packs { margin-top: 1.75rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.pack { position: relative; min-width: 0; background: var(--card); border-radius: 1.75rem; padding: 2.1rem 2rem 2.3rem; border: 2px solid transparent; box-shadow: 0 0.1rem 0 rgba(15, 29, 51, 0.04), 0 2.2rem 3.4rem -2rem rgba(15, 29, 51, 0.4); transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s ease, box-shadow 0.3s ease; will-change: transform; }
+.pack.on { border-color: var(--coral); box-shadow: 0 0.1rem 0 rgba(15, 29, 51, 0.04), 0 2.6rem 3.8rem -1.9rem rgba(214, 60, 25, 0.55); }
+.pack .shine { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 0.3s ease; background: radial-gradient(18rem 18rem at var(--mx, 50%) var(--my, 0%), rgba(255, 90, 54, 0.12), rgba(255, 90, 54, 0) 70%); }
+.pack:hover .shine { opacity: 1; }
+.pack h3 { font-family: var(--body); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); display: flex; align-items: center; gap: 0.6rem; }
+.pack h3 span { font-size: 0.7rem; letter-spacing: 0.08em; padding: 0.22rem 0.6rem; border-radius: 999px; background: var(--coral); color: #ffffff; }
+.num { display: block; margin-top: 1.1rem; font-family: var(--display); font-weight: 800; font-size: clamp(3.1rem, 5.3vw, 4.6rem); line-height: 0.95; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.unit { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.55rem; font-size: 1.1rem; font-weight: 600; }
+.unit em { background: #f1ece2; color: var(--soft); }
+.price { margin: 1.5rem 0 0; padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: var(--display); font-size: 1.55rem; font-weight: 700; letter-spacing: -0.015em; font-variant-numeric: tabular-nums; }
+.price span { font-family: var(--body); font-size: 0.95rem; font-weight: 400; letter-spacing: 0; color: var(--soft); }
+.plus { margin: 1.3rem 0 0; font-size: 0.9rem; font-weight: 700; color: var(--soft); }
+.pack ul { list-style: none; margin: 1.3rem 0 0; padding: 0; display: grid; gap: 0.8rem; }
+.plus + ul { margin-top: 0.8rem; }
+.pack li { position: relative; padding-left: 2.1rem; }
+.pack li::before { content: ""; position: absolute; left: 0; top: 0.08em; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: #ffe6de; }
+.pack li::after { content: ""; position: absolute; left: 0.42rem; top: 0.5em; width: 0.55rem; height: 0.28rem; border-left: 2px solid var(--coral-deep); border-bottom: 2px solid var(--coral-deep); transform: rotate(-45deg); }
+.straight { margin: 1.75rem 0.25rem 0; max-width: 58rem; font-size: 1.05rem; color: var(--soft); }
+.straight b { color: var(--ink); font-weight: 700; }
+
+/* ================= a new front door ================= */
+.door-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: end; }
+.setup { background: var(--card); border-radius: 1.4rem; padding: 1.2rem 1.5rem; max-width: 25rem; border: 1px solid var(--line); }
+.what { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); }
+.setup .amount { font-family: var(--display); font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.setup p { margin: 0.3rem 0 0; font-size: 0.95rem; color: var(--soft); }
+.browser { margin-top: 2.25rem; border-radius: 1.4rem; overflow: hidden; background: #ffffff; border: 1px solid var(--line); box-shadow: 0 3rem 5rem -2.5rem rgba(15, 29, 51, 0.55); }
+.bar { display: flex; align-items: center; gap: 0.45rem; padding: 0.7rem 1rem; background: #ebe4d6; }
+.bar i { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: #cdbfa6; flex: none; }
+.url { flex: 1; max-width: 22rem; margin: 0 auto; padding: 0.3rem 0.9rem; border-radius: 999px; background: #ffffff; font-size: 0.8rem; color: var(--soft); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.site { container-type: inline-size; background: #fbf8f2; }
+.s-nav { display: flex; align-items: center; justify-content: space-between; gap: 2cqw; padding: 1.5cqw 3.5cqw 0.5cqw; }
+.s-nav img { height: 6cqw; width: auto; }
+.s-links { display: flex; align-items: center; gap: 2.8cqw; font-size: 1.45cqw; font-weight: 600; }
+.s-wa { display: inline-flex; align-items: center; padding: 0.9cqw 1.7cqw; border-radius: 999px; background: var(--coral-deep); color: #ffffff; font-weight: 700; }
+.s-hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 3.5cqw; align-items: center; padding: 2cqw 3.5cqw 3.5cqw; }
+.s-pill { display: inline-flex; padding: 0.6cqw 1.3cqw; border-radius: 999px; background: #e3edfa; color: var(--blue-deep); font-size: 1.25cqw; font-weight: 700; }
+.s-hero h3 { margin-top: 1.5cqw; font-size: 5cqw; line-height: 1; letter-spacing: -0.04em; }
+.s-hero h3 em { font-style: normal; color: var(--blue); }
+.s-hero p { margin: 1.7cqw 0 0; max-width: 40cqw; font-size: 1.75cqw; line-height: 1.45; color: var(--soft); }
+.s-btns { display: flex; flex-wrap: wrap; gap: 1.2cqw; margin-top: 2.5cqw; }
+.s-btn { display: inline-flex; padding: 1.2cqw 2.3cqw; border-radius: 999px; font-size: 1.6cqw; font-weight: 700; }
+.s-btn.wa { background: var(--coral-deep); color: #ffffff; }
+.s-btn.line { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.s-photo { position: relative; }
+.s-photo img { width: 100%; aspect-ratio: 1.12; object-fit: cover; object-position: 80% 50%; border-radius: 3cqw 3cqw 3cqw 13cqw; }
+.s-badge { position: absolute; left: -3cqw; bottom: 3.5cqw; max-width: 27cqw; display: flex; align-items: center; gap: 1cqw; padding: 1.2cqw 1.6cqw; border-radius: 1.6cqw; background: #ffffff; font-size: 1.35cqw; font-weight: 600; line-height: 1.3; box-shadow: 0 2cqw 3cqw -1.5cqw rgba(15, 29, 51, 0.5); }
+.s-badge i { width: 2.6cqw; height: 2.6cqw; border-radius: 50%; background: var(--blue); flex: none; display: grid; place-items: center; }
+.s-badge i svg { width: 60%; height: 60%; }
+.s-moments { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6cqw; padding: 0 3.5cqw 3.5cqw; }
+.s-moment { display: flex; align-items: center; justify-content: space-between; gap: 1cqw; padding: 1.6cqw 1.9cqw; border-radius: 1.6cqw; background: #ffffff; border: 1px solid var(--line); font-size: 1.55cqw; font-weight: 700; }
+.s-moment span { color: var(--coral-deep); }
+@container (max-width: 40rem) {
+  .s-nav { padding: 0.9rem 1rem 0.3rem; }
+  .s-nav img { height: 2.8rem; }
+  .s-links > span { display: none; }
+  .s-links { font-size: 0.78rem; }
+  .s-wa { padding: 0.45rem 0.8rem; }
+  .s-hero { grid-template-columns: 1fr; gap: 1.25rem; padding: 0.9rem 1rem 1.25rem; }
+  .s-pill { font-size: 0.72rem; padding: 0.3rem 0.65rem; }
+  .s-hero h3 { margin-top: 0.7rem; font-size: 2.1rem; }
+  .s-hero p { max-width: none; margin-top: 0.7rem; font-size: 0.98rem; }
+  .s-btns { gap: 0.5rem; margin-top: 1rem; }
+  .s-btn { padding: 0.65rem 1.05rem; font-size: 0.9rem; }
+  .s-photo img { border-radius: 1.2rem 1.2rem 1.2rem 4rem; }
+  .s-badge { left: 0.6rem; bottom: 0.6rem; max-width: 13.5rem; gap: 0.5rem; padding: 0.5rem 0.7rem; border-radius: 0.8rem; font-size: 0.75rem; }
+  .s-badge i { width: 1.3rem; height: 1.3rem; }
+  .s-moments { grid-template-columns: 1fr; gap: 0.5rem; padding: 0 1rem 1.25rem; }
+  .s-moment { padding: 0.75rem 0.95rem; border-radius: 0.8rem; font-size: 0.92rem; }
+}
+
+/* ================= next steps, footer ================= */
+.next { margin-top: 5rem; background: var(--card); border-radius: 1.75rem; padding: 2.25rem; border: 1px solid var(--line); }
+.next h2 { margin-top: 0.35rem; font-size: clamp(1.7rem, 2.6vw, 2.2rem); }
+.next ol { list-style: none; counter-reset: step; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 2rem; }
+.next li { counter-increment: step; position: relative; padding-left: 3rem; min-height: 2.2rem; }
+.next li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; color: #ffffff; background: var(--ink); }
+.next li b { display: block; }
+.next li span { color: var(--soft); }
+.tail { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2rem; align-items: center; padding: 2.5rem 0 3.5rem; }
+.tail img { height: 4.2rem; width: auto; }
+.fine { margin: 0; font-size: 0.875rem; color: var(--soft); }
+
+/* ================= story markers, linked ads, known people, closing ================= */
+.step { display: inline-flex; align-items: center; gap: 0.6rem; margin: 0 0 0.9rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft); }
+.step b, .who b { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--coral); color: #ffffff; font-family: var(--display); font-size: 0.9rem; letter-spacing: 0; flex: none; }
+.who { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+.who b { background: #ffffff; color: var(--blue-deep); }
+button.cta { appearance: none; border: 0; color: var(--ink); font-family: inherit; cursor: pointer; transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease; }
+button.cta:hover { background: var(--blue); color: #ffffff; transform: translateY(-1px); }
+button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.fineprint b { color: var(--ink); }
+.swipe { display: none; }
+.known { margin-top: 2.25rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: stretch; }
+.k-card { background: var(--card); border: 1px solid var(--line); border-radius: 1.5rem; padding: 1.4rem; display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.k-card > p { margin: auto 0 0; font-size: 0.95rem; color: var(--soft); }
+.k-chat { border-radius: 1rem; background: #efe7db; padding: 0.9rem 0.8rem; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.9rem; line-height: 1.4; }
+.k-chat .m { max-width: 90%; }
+.g-card { border-radius: 1rem; border: 1px solid var(--line); background: #fbf8f2; padding: 1rem 1.05rem 1.1rem; }
+.g-card strong { display: block; font-family: var(--display); font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+.g-card small { display: block; margin-top: 0.15rem; color: var(--soft); font-size: 0.88rem; }
+.g-btns { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.85rem; }
+.g-btns span { padding: 0.4rem 0.8rem; border-radius: 999px; background: #e3edfa; color: var(--blue-deep); font-weight: 700; font-size: 0.82rem; }
+.g-list { list-style: none; margin: 0.95rem 0 0; padding: 0; display: grid; gap: 0.5rem; font-size: 0.92rem; }
+.g-list li { position: relative; padding-left: 1.7rem; }
+.g-list li::before { content: ""; position: absolute; left: 0; top: 0.12em; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--blue); }
+.g-list li::after { content: ""; position: absolute; left: 0.34rem; top: 0.5em; width: 0.48rem; height: 0.24rem; border-left: 2px solid #ffffff; border-bottom: 2px solid #ffffff; transform: rotate(-45deg); }
+.s-how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2cqw; padding: 3cqw 3.5cqw; background: #ffffff; color: var(--ink); border-top: 1px solid var(--line); }
+.s-how div { display: flex; align-items: center; gap: 1.2cqw; font-size: 1.6cqw; font-weight: 600; line-height: 1.3; }
+.s-how b { flex: none; width: 3.4cqw; height: 3.4cqw; border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #ffffff; font-family: var(--display); font-size: 1.7cqw; }
+@container (max-width: 40rem) {
+  .s-how { grid-template-columns: 1fr; gap: 0.7rem; padding: 1.2rem 1rem; }
+  .s-how div { font-size: 0.92rem; gap: 0.7rem; }
+  .s-how b { width: 1.8rem; height: 1.8rem; font-size: 0.95rem; }
+}
+.next { border: 0; border-radius: 2.25rem; padding: 2.75rem; color: #ffffff; background: radial-gradient(26rem 18rem at 100% 0%, rgba(14, 98, 186, 0.55), rgba(14, 98, 186, 0) 68%), var(--night); box-shadow: 0 2.6rem 4rem -2.2rem rgba(12, 24, 48, 0.7); }
+.next .what { color: #a9b9d1; }
+.next .lede { color: #c7d3e6; }
+.next li::before { background: var(--coral); }
+.next li span { color: #c7d3e6; }
+.sign { margin: 1.9rem 0 0; padding-top: 1.3rem; border-top: 1px solid rgba(255, 255, 255, 0.14); color: #c7d3e6; }
+.sign a { display: table; max-width: 100%; margin-top: 0.9rem; padding: 0.62rem 1.1rem; border-radius: 999px; background: var(--coral-deep); color: #ffffff; font-size: clamp(0.72rem, 3.5vw, 1rem); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.sign a:hover { background: var(--coral); }
+.sign b { display: block; margin-bottom: 0.15rem; color: #ffffff; font-family: var(--display); font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
+
+/* ================= tablets ================= */
+@media (max-width: 64rem) {
+  .hero { grid-template-columns: 1fr; gap: 2.25rem; }
+  .live { grid-template-columns: 1fr; padding: 2.25rem 1.75rem 2.5rem; }
+  .dial { grid-template-columns: 1fr; padding: 2.25rem 1.75rem; gap: 2rem; }
+  .packs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .packs .pack:first-child { grid-column: 1 / -1; }
+  .packs .pack:first-child ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+  .ad-row { gap: 1.1rem; }
+  .over span { font-size: 0.88rem; }
+  .ad footer { flex-direction: column; align-items: flex-start; }
+}
+/* ================= phones ================= */
+@media (max-width: 46rem) {
+  .block, .live, .dial, .next { margin-top: 3.5rem; }
+  .ad-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(19rem, 80vw); overflow-x: auto; scroll-snap-type: x mandatory; margin-left: -1.5rem; margin-right: -1.5rem; padding: 0.75rem 1.5rem 2.25rem; scrollbar-width: none; }
+  .ad-row::-webkit-scrollbar { display: none; }
+  .ad, .ad:nth-child(1), .ad:nth-child(2), .ad:nth-child(3) { transform: none; scroll-snap-align: center; }
+  .ad footer { flex-direction: row; align-items: center; }
+  .fineprint { margin-top: 0; }
+  .phones { grid-template-columns: minmax(0, 17rem); }
+  .hand { transform: rotate(90deg); margin: 0 auto; }
+  .lock { height: 15.5rem; }
+  .phones > div:last-child { max-width: 13.5rem; margin: 0 auto; width: 100%; }
+  .packs { grid-template-columns: 1fr; gap: 1.25rem; }
+  .packs .pack:first-child ul { grid-template-columns: 1fr; }
+  .door-head { grid-template-columns: 1fr; gap: 1.25rem; }
+  .setup { max-width: none; }
+  .next ol { grid-template-columns: 1fr; }
+  .tail { grid-template-columns: 1fr; }
+  #dots { height: 14rem; }
+}
+@media (max-width: 30rem) {
+  .wrap { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .ad-row { margin-left: -1.1rem; margin-right: -1.1rem; padding-left: 1.1rem; padding-right: 1.1rem; }
+  .sub { font-size: 1.1rem; }
+  .board { padding: 1.1rem 1rem 1.2rem; border-radius: 1.6rem; }
+  .tab { padding: 0.5rem 0.75rem; font-size: 0.85rem; }
+  .pipes { grid-template-columns: minmax(0, 9.6rem) minmax(1.5rem, 1fr) minmax(0, 5.6rem); }
+  .src { font-size: 0.8rem; padding: 0.5rem 0.55rem; gap: 0.45rem; }
+  .src .ic { width: 1.45rem; height: 1.45rem; }
+  .hubnote b { font-size: 0.95rem; }
+  .live, .dial { padding: 1.9rem 1.2rem 2.1rem; border-radius: 1.75rem; }
+  .pack { padding-left: 1.6rem; padding-right: 1.6rem; }
+  .next { padding: 1.6rem 1.3rem; }
+}
+@media (max-width: 64rem) {
+  .known { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .known .k-card:last-child { grid-column: 1 / -1; }
+  .next { padding: 2.25rem 1.75rem; }
+}
+@media (max-width: 54rem) {
+  .links { display: none; }
+  .nav { justify-content: space-between; }
+}
+@media (max-width: 46rem) {
+  .known { grid-template-columns: 1fr; }
+  .swipe { display: inline; }
+}
+@media (max-width: 30rem) {
+  .logo { height: 3.1rem; }
+  .top.stuck .logo { height: 2.7rem; }
+  .btn.small { padding: 0.55rem 0.95rem; font-size: 0.86rem; }
+  .next { padding: 1.9rem 1.3rem; border-radius: 1.75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hot path, .m, .sent, .note, .try i, .typing i, .phone.ring, .msgs.fresh .tap { animation: none; }
+  .ad, .pack, .btn { transition: none; }
+}
+@media print {
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  * { animation: none !important; transition: none !important; }
+  .actions, .again, .try { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap nav">
+    <img class="logo" src="assets/medcare-logo-dark.png" width="566" height="302" alt="Medcare Solutions. Authorised Financial Service Provider, FSP 52267">
+    <nav class="links" aria-label="Sections"><a href="#ads">The ads</a><a href="#chat">How a lead arrives</a><a href="#packages">Packages</a><a href="#site">Your website</a></nav>
+    <a class="btn small" href="#packages">See the packages</a>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero" aria-label="The idea">
+    <div>
+      <p class="kicker">A proposal for Medcare Solutions &middot; December 2026</p>
+      <h1>Right now, <span class="hot">one insurer<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 12 C 40 4, 70 17, 105 9 S 170 6, 197 12"/></svg></span> decides how many people you speak&nbsp;to.</h1>
+      <p class="sub">Here is how Medcare gets its own leads. People asking for cover, sent straight to your phone on WhatsApp. <b>You do the selling.</b></p>
+      <div class="actions">
+        <a class="btn" href="#packages">See the packages
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg>
+        </a>
+        <a class="btn ghost" href="#ads">See the ads</a>
+      </div>
+      <ul class="ticks">
+        <li>You approve every ad</li>
+        <li>You own every account</li>
+        <li>Leads go straight to your phone</li>
+      </ul>
+    </div>
+
+    <div class="board" id="board" data-mode="own">
+      <div class="tabs" role="group" aria-label="Compare today with having your own leads">
+        <button class="tab" id="tab-today" type="button" aria-pressed="false">Today</button>
+        <button class="tab" id="tab-own" type="button" aria-pressed="true">With your own leads</button>
+      </div>
+      <div class="pipes" id="pipes">
+        <canvas id="pipes-cv" aria-hidden="true"></canvas>
+        <ul class="srcs" aria-label="Where leads come from">
+          <li class="src theirs"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></span>One insurer</li>
+          <li class="src own"><span class="ic" aria-hidden="true">f</span>Facebook ads</li>
+          <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/></svg></span>Instagram ads</li>
+          <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>Google and reviews</li>
+          <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6"/><path d="M16 5.200a3.200 3.200 0 0 1 0 5.800"/><path d="M18 14.500c1.800.900 3 2.800 3 5.500"/></svg></span>Past clients</li>
+        </ul>
+        <div class="hubcol">
+          <div class="hub" id="hub"><img src="assets/medcare-logo-white.png" width="566" height="274" alt="Medcare Solutions"></div>
+          <div class="hubnote" aria-live="polite"><b id="hub-b">+70 to 90 a month</b><small id="hub-s">Starter estimate</small></div>
+        </div>
+      </div>
+      <p class="verdict"><b id="verdict-b">Four more sources, and they're yours.</b> <span id="verdict-s">What the insurer sends still comes in.</span></p>
+    </div>
+  </section>
+
+</div>
+
+<main class="wrap">
+
+  <!-- ============ sample ads ============ -->
+  <section class="block" id="ads" aria-label="Sample ads">
+    <p class="step"><b>1</b>They see your ad</p>
+    <h2>The ads people would see</h2>
+    <p class="lede">Each one meets someone at the moment they need cover. One tap opens a WhatsApp chat with Medcare.</p>
+
+    <div class="ad-row">
+      <article class="ad">
+        <header><span class="av" aria-hidden="true">M</span><span><b>Medcare Solutions</b><small>Sponsored</small></span></header>
+        <p class="ad-text">Expecting? We'll go through your maternity benefits with you on WhatsApp. It costs nothing to ask.</p>
+        <div class="creative">
+          <img class="ph" src="assets/ad-baby.jpg" width="1280" height="720" style="object-position: 68% 50%" alt="A couple on a couch. She is pregnant and they are both smiling.">
+          <img class="sig" src="assets/medcare-logo-white.png" width="566" height="274" alt="">
+          <div class="over"><strong>Baby on the way?</strong><span>Check what your medical aid pays before the bills arrive.</span></div>
+        </div>
+        <footer><span><small>WhatsApp</small><b>Chat to an adviser</b></span><button class="cta" type="button" data-ad="baby"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20l1.200-5A8.500 8.500 0 1 1 21 11.500z"/></svg>Send message</button></footer>
+      </article>
+
+      <article class="ad">
+        <header><span class="av" aria-hidden="true">M</span><span><b>Medcare Solutions</b><small>Sponsored</small></span></header>
+        <p class="ad-text">New job, or going out on your own? Message us and an adviser will go through your options with you.</p>
+        <div class="creative">
+          <img class="ph" src="assets/ad-newjob.jpg" width="1280" height="720" style="object-position: 26% 50%" alt="A woman walking out of an office building carrying a box with her things.">
+          <img class="sig" src="assets/medcare-logo-white.png" width="566" height="274" alt="">
+          <div class="over"><strong>Leaving your company medical aid?</strong><span>You have options. We'll walk you through them.</span></div>
+        </div>
+        <footer><span><small>WhatsApp</small><b>Chat to an adviser</b></span><button class="cta" type="button" data-ad="job"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20l1.200-5A8.500 8.500 0 1 1 21 11.500z"/></svg>Send message</button></footer>
+      </article>
+
+      <article class="ad">
+        <header><span class="av" aria-hidden="true">M</span><span><b>Medcare Solutions</b><small>Sponsored</small></span></header>
+        <p class="ad-text">Did your contribution jump this year? Message us. An adviser will check your plan against the others.</p>
+        <div class="creative">
+          <img class="ph" src="assets/ad-increase.jpg" width="1280" height="720" style="object-position: 70% 50%" alt="A man at a kitchen table frowning at a letter.">
+          <img class="sig" src="assets/medcare-logo-white.png" width="566" height="274" alt="">
+          <div class="over"><strong>Medical aid went up again?</strong><span>See what changed, and what you can do about it.</span></div>
+        </div>
+        <footer><span><small>WhatsApp</small><b>Chat to an adviser</b></span><button class="cta" type="button" data-ad="up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20l1.200-5A8.500 8.500 0 1 1 21 11.500z"/></svg>Send message</button></footer>
+      </article>
+    </div>
+    <p class="fineprint">Samples. You approve every ad before it runs. <b>Tap Send message on any of them</b> to follow it through.<span class="swipe"> Swipe for the other two.</span></p>
+  </section>
+
+  <!-- ============ the chat ============ -->
+  <section class="live" id="chat" aria-label="How a lead reaches you">
+    <div>
+      <h2>They tap. You get the lead.</h2>
+      <p class="lede">The chat asks three quick questions, then hands the person to your adviser. Nobody at Medcare has to sit and watch WhatsApp.</p>
+      <span class="try"><i aria-hidden="true"></i>Try it. Tap the buttons in the chat.</span>
+      <div><button class="btn again" id="again" type="button" hidden>Start again</button></div>
+    </div>
+
+    <div class="phones">
+      <div>
+        <span class="who"><b>2</b>They answer three taps</span>
+        <div class="phone">
+          <div class="screen">
+            <div class="chat-top">
+              <span class="av" aria-hidden="true">M</span>
+              <span><b>Medcare Solutions</b><small>FSP 52267 &middot; online</small></span>
+            </div>
+            <div class="msgs fresh" id="msgs" aria-live="polite">
+              <div class="m them">Hi Medcare, I saw your ad about maternity cover</div>
+              <div class="m us">Hi, thanks for messaging Medcare Solutions. What do you need help with?</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hand" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24h34"/><path d="M28 12l12 12-12 12"/></svg>
+
+      <div>
+        <span class="who"><b>3</b>Your adviser gets it</span>
+        <div class="phone" id="adviser">
+          <div class="lock">
+            <time id="lock-time">14:02</time>
+            <span class="day" id="lock-day">Thursday 3 December</span>
+            <div class="inbox" id="inbox" aria-live="polite">
+              <div class="note wait hold">Leads land here</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ people who already know Medcare ============ -->
+  <section class="block" id="known" aria-label="People who already know Medcare">
+    <h2>And the people who already know you</h2>
+    <p class="lede">Past clients, old enquiries and people who find you on Google. They cost almost nothing to reach.</p>
+    <div class="known">
+      <article class="k-card">
+        <span class="what">To a past client</span>
+        <div class="k-chat">
+          <div class="m us">Hi Thandi, it's Medcare Solutions. Next year's medical aid increases are out. Want us to check your plan against the others?</div>
+          <div class="m us">Reply YES and an adviser will call you. Reply STOP and we won't message again.</div>
+          <div class="m them">YES</div>
+        </div>
+        <p>Sent only to people who agreed to hear from you.</p>
+      </article>
+      <article class="k-card">
+        <span class="what">After a client signs up</span>
+        <div class="k-chat">
+          <div class="m us">Thanks for choosing Medcare, Sipho. Would you leave us a quick Google review? It takes a minute.</div>
+          <div class="m them">Done, with pleasure.</div>
+        </div>
+        <p>More reviews put you higher when someone searches for a broker.</p>
+      </article>
+      <article class="k-card">
+        <span class="what">Your Google listing</span>
+        <div class="g-card">
+          <strong>Medcare Solutions</strong>
+          <small>Insurance broker &middot; South Africa</small>
+          <div class="g-btns" aria-hidden="true"><span>Call</span><span>WhatsApp</span><span>Website</span></div>
+          <ul class="g-list">
+            <li>Right number and hours</li>
+            <li>WhatsApp button added</li>
+            <li>Services and photos filled in</li>
+          </ul>
+        </div>
+        <p>Fixed so people can reach you in one tap.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ budget slider and packages ============ -->
+  <section class="dial" id="packages" aria-label="Budget and leads">
+    <div>
+      <h2>More budget, more people</h2>
+      <label for="budget">Drag to set a monthly budget</label>
+      <input class="range" id="budget" type="range" min="0" max="100" step="1" value="0">
+      <div class="marks">
+        <button class="mark on" type="button" data-p="0">Starter</button>
+        <button class="mark" type="button" data-p="40">Growth</button>
+        <button class="mark" type="button" data-p="100">Full</button>
+      </div>
+      <div class="out" aria-live="polite">
+        <span class="big" id="out-n">80</span>
+        <span class="cap">leads a month <em>estimate</em></span>
+        <ul class="facts">
+          <li><b id="out-r">R10,380</b> a month &middot; <span id="out-name">Starter</span></li>
+          <li>About <b id="out-day">4</b> new people every working day</li>
+          <li id="out-range">Could land between 40 and 135</li>
+          <li id="out-staff" hidden></li>
+        </ul>
+      </div>
+    </div>
+    <div class="field">
+      <p>Each dot is one person asking Medcare to call them.</p>
+      <canvas id="dots" role="img" aria-label="A field of dots, one for each lead in a month at the chosen budget."></canvas>
+    </div>
+  </section>
+
+  <div class="packs" id="packs">
+
+    <article class="pack on" data-at="0">
+      <span class="shine" aria-hidden="true"></span>
+      <h3>Starter <span>Start here</span></h3>
+      <span class="num">70&ndash;90</span>
+      <span class="unit">leads a month <em>estimate</em></span>
+      <p class="price">R10,380 <span>a month</span></p>
+      <ul>
+        <li>Ads on Facebook and Instagram</li>
+        <li>WhatsApp auto-reply that takes their details</li>
+        <li>Every lead sent to your phone straight away</li>
+        <li>5 ads to start, new ones every month</li>
+        <li>Messages to past clients and old enquiries</li>
+        <li>Google listing fixed, reviews chased</li>
+        <li>Weekly report</li>
+      </ul>
+    </article>
+
+    <article class="pack" data-at="40">
+      <span class="shine" aria-hidden="true"></span>
+      <h3>Growth</h3>
+      <span class="num">160&ndash;180</span>
+      <span class="unit">leads a month <em>estimate</em></span>
+      <p class="price">R25,950 <span>a month</span></p>
+      <p class="plus">Everything in Starter, plus</p>
+      <ul>
+        <li>Video ads</li>
+        <li>A second product advertised, if your licence covers it</li>
+        <li>Ads in a second language, if your team speaks it</li>
+      </ul>
+    </article>
+
+    <article class="pack" data-at="100">
+      <span class="shine" aria-hidden="true"></span>
+      <h3>Full</h3>
+      <span class="num">450</span>
+      <span class="unit">leads a month <em>estimate</em></span>
+      <p class="price">R86,500 <span>a month</span></p>
+      <p class="plus">Everything in Growth, plus</p>
+      <ul>
+        <li>Google ads</li>
+        <li>TikTok ads</li>
+        <li>Ads that chase up people who looked but didn't message</li>
+        <li>Community radio and the local paper</li>
+      </ul>
+    </article>
+
+  </div>
+
+  <p class="straight"><b>These are estimates, not promises.</b> Starter assumes about 300 clients already on your books. Three months of running shows the real number. Growth needs one person mostly on the phone. Full needs two.</p>
+
+  <!-- ============ a new front door ============ -->
+  <section class="block" id="site" aria-label="A new homepage">
+    <div class="door-head">
+      <div>
+        <h2>And a front door to match</h2>
+        <p class="lede">Everyone who sees an ad looks you up before they answer the phone. This is a first sketch of what they could find.</p>
+      </div>
+      <div class="setup">
+        <div class="what">Once-off setup</div>
+        <div class="amount">R16,500</div>
+        <p>Your current site, Google and Facebook tidied up. WhatsApp set up. First ads made and tested. A full rebuild like this one is quoted separately.</p>
+      </div>
+    </div>
+
+    <div class="browser">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">medcaresolutions.co.za</span></div>
+      <div class="site">
+        <div class="s-nav">
+          <img src="assets/medcare-logo-dark.png" width="566" height="302" alt="Medcare Solutions">
+          <div class="s-links"><span>Medical aid</span><span>How it works</span><span>About us</span><b class="s-wa">WhatsApp us</b></div>
+        </div>
+        <div class="s-hero">
+          <div>
+            <span class="s-pill">Authorised FSP 52267</span>
+            <h3>The right cover, <em>explained by a person.</em></h3>
+            <p>We compare medical aids side by side and talk you through the one that fits. It costs you nothing to ask.</p>
+            <div class="s-btns"><span class="s-btn wa">Chat on WhatsApp</span><span class="s-btn line">Call me back</span></div>
+          </div>
+          <div class="s-photo">
+            <img src="assets/site-family.jpg" width="1280" height="720" alt="A family of four laughing in a garden under a jacaranda tree.">
+            <div class="s-badge"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg></i>We never ask for banking details on WhatsApp</div>
+          </div>
+        </div>
+        <div class="s-moments">
+          <div class="s-moment">Baby on the way <span aria-hidden="true">&rarr;</span></div>
+          <div class="s-moment">Changing jobs <span aria-hidden="true">&rarr;</span></div>
+          <div class="s-moment">Contribution went up <span aria-hidden="true">&rarr;</span></div>
+        </div>
+        <div class="s-how">
+          <div><b>1</b><span>Tell us what's changed</span></div>
+          <div><b>2</b><span>We compare the options for you</span></div>
+          <div><b>3</b><span>You choose. We do the paperwork.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ next ============ -->
+  <section class="next" aria-label="To get started">
+    <div class="what">Next</div>
+    <h2>To get started</h2>
+    <p class="lede">Go ahead in December and the first ads can run in late January.</p>
+    <ol>
+      <li><b>Pick a package.</b><span>Starter is where I'd begin.</span></li>
+      <li><b>Send your FSP licence certificate and your list of insurers.</b><span>It decides which products we can advertise.</span></li>
+      <li><b>Tell me who will phone the leads, and how many clients are on your books.</b><span>Speed of reply matters more than anything else.</span></li>
+      <li><b>Register on the national do-not-contact registry by 13 December 2026.</b><span>It costs R2,574. Ask your compliance officer to confirm it applies to you.</span></li>
+    </ol>
+    <p class="sign"><b>Reuben Hasandedic</b>Tell me which package and I'll take it from there.<a href="mailto:reuben.campaignenterprise@gmail.com">reuben.campaignenterprise@gmail.com</a></p>
+  </section>
+
+  <footer class="tail">
+    <img src="assets/medcare-logo-dark.png" width="566" height="302" alt="Medcare Solutions">
+    <p class="fine">A proposal prepared for Medcare Solutions by Reuben Hasandedic, December 2026. A lead is a real person who asked Medcare to contact them. Lead numbers are estimates from month three. Prices exclude VAT. Ads and the homepage are samples.</p>
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function byId(id) { return document.getElementById(id); }
+
+  /* 0. Menu links scroll inside the page, and the top bar gains a line once the page has moved. */
+  (function () {
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a) return;
+      var to = byId(a.getAttribute('href').slice(1));
+      if (!to) return;
+      e.preventDefault();
+      to.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    });
+    var top = byId('top');
+    if (!top) return;
+    function mark() { top.classList.toggle('stuck', (window.pageYOffset || document.documentElement.scrollTop || 0) > 8); }
+    window.addEventListener('scroll', mark, { passive: true });
+    mark();
+  })();
+
+  /* 1. The board: one source today, five with your own leads. Dots travel along each line into Medcare. */
+  (function () {
+    var board = byId('board'), wrap = byId('pipes'), cv = byId('pipes-cv'), hub = byId('hub');
+    if (!board || !wrap || !cv || !cv.getContext || !hub) return;
+    var ctx = cv.getContext('2d');
+    var chips = Array.prototype.slice.call(board.querySelectorAll('.src'));
+    var tabToday = byId('tab-today'), tabOwn = byId('tab-own');
+    var paths = [], W = 0, H = 0, mode = 'own', touched = false, running = false, seen = false, last = 0, clock = 0;
+    var words = {
+      today: ['As many as they send', '', 'One source, and it isn\'t yours.', 'When they send less, you speak to fewer people.'],
+      own: ['+70 to 90 a month', 'Starter estimate', 'Four more sources, and they\'re yours.', 'What the insurer sends still comes in.']
+    };
+
+    function measure() {
+      var b = wrap.getBoundingClientRect();
+      W = b.width; H = b.height;
+      var d = Math.min(window.devicePixelRatio || 1, 2);
+      cv.width = Math.max(1, Math.round(W * d)); cv.height = Math.max(1, Math.round(H * d));
+      ctx.setTransform(d, 0, 0, d, 0, 0);
+      var h = hub.getBoundingClientRect();
+      var hx = h.left - b.left, hy = h.top - b.top + h.height / 2, spread = Math.min(13, h.height / 8);
+      paths = chips.map(function (c, i) {
+        var r = c.getBoundingClientRect(), old = paths[i];
+        return {
+          x0: r.right - b.left + 3, y0: r.top - b.top + r.height / 2,
+          x1: hx - 9, y1: hy + (i - (chips.length - 1) / 2) * spread,
+          own: c.classList.contains('own'),
+          dots: old ? old.dots : [], next: old ? old.next : 0.2 + i * 0.17
+        };
+      });
+    }
+    function at(p, t) {
+      var dx = p.x1 - p.x0, ax = p.x0 + dx * 0.55, bx = p.x1 - dx * 0.55, u = 1 - t;
+      return [u * u * u * p.x0 + 3 * u * u * t * ax + 3 * u * t * t * bx + t * t * t * p.x1,
+              u * u * u * p.y0 + 3 * u * u * t * p.y0 + 3 * u * t * t * p.y1 + t * t * t * p.y1];
+    }
+    function dry() { return mode === 'today' && (clock % 5.2) > 2.6; }
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      paths.forEach(function (p) {
+        var on = mode === 'own' || !p.own, dx = p.x1 - p.x0;
+        ctx.beginPath();
+        ctx.moveTo(p.x0, p.y0);
+        ctx.bezierCurveTo(p.x0 + dx * 0.55, p.y0, p.x1 - dx * 0.55, p.y1, p.x1, p.y1);
+        ctx.lineWidth = on ? 2 : 1.25;
+        ctx.setLineDash(on ? [] : [3, 6]);
+        ctx.strokeStyle = !on ? 'rgba(255,255,255,0.16)' : p.own ? 'rgba(255,138,102,0.5)' : (dry() ? 'rgba(255,255,255,0.14)' : 'rgba(255,255,255,0.32)');
+        ctx.stroke();
+        ctx.setLineDash([]);
+        p.dots.forEach(function (t) {
+          var q = at(p, t);
+          ctx.beginPath();
+          ctx.arc(q[0], q[1], 3.6, 0, 6.2832);
+          ctx.fillStyle = p.own ? '#ff8a66' : '#eef3fb';
+          ctx.shadowColor = p.own ? 'rgba(255,110,70,0.9)' : 'rgba(255,255,255,0.8)';
+          ctx.shadowBlur = 10;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        });
+      });
+    }
+    function step(now) {
+      if (!running) return;
+      var dt = Math.min(0.05, (now - last) / 1000 || 0);
+      last = now; clock += dt;
+      board.classList.toggle('dry', dry());
+      paths.forEach(function (p) {
+        var i, keep = [];
+        for (i = 0; i < p.dots.length; i++) { p.dots[i] += dt * 0.4; if (p.dots[i] < 1) keep.push(p.dots[i]); }
+        p.dots = keep;
+        p.next -= dt;
+        if (p.next <= 0) {
+          var flowing = p.own ? mode === 'own' : !dry();
+          if (flowing) p.dots.push(0);
+          p.next = p.own ? 0.55 + Math.random() * 0.75 : 0.85 + Math.random() * 0.35;
+        }
+      });
+      draw();
+      window.requestAnimationFrame(step);
+    }
+    function setMode(m) {
+      mode = m;
+      board.setAttribute('data-mode', m);
+      tabToday.setAttribute('aria-pressed', m === 'today' ? 'true' : 'false');
+      tabOwn.setAttribute('aria-pressed', m === 'own' ? 'true' : 'false');
+      var w = words[m];
+      byId('hub-b').textContent = w[0]; byId('hub-s').textContent = w[1];
+      byId('verdict-b').textContent = w[2]; byId('verdict-s').textContent = w[3];
+      clock = 0;
+      if (m === 'today') paths.forEach(function (p) { if (p.own) p.dots = []; });
+      if (calm) still();
+    }
+    function still() {
+      paths.forEach(function (p) { p.dots = (mode === 'own' || !p.own) ? [0.3, 0.72] : []; });
+      draw();
+    }
+    tabToday.addEventListener('click', function () { touched = true; setMode('today'); });
+    tabOwn.addEventListener('click', function () { touched = true; setMode('own'); });
+
+    measure();
+    if (calm) { still(); }
+    else {
+      setMode('today');
+      var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          running = e.isIntersecting;
+          if (running) {
+            last = window.performance.now();
+            window.requestAnimationFrame(step);
+            if (!seen) { seen = true; window.setTimeout(function () { if (!touched) setMode('own'); }, 4600); }
+          }
+        });
+      }, { threshold: 0.3 }) : null;
+      if (io) io.observe(board); else { running = true; window.requestAnimationFrame(step); }
+    }
+    var timer;
+    function again() { clearTimeout(timer); timer = setTimeout(function () { measure(); if (calm) still(); else draw(); }, 120); }
+    window.addEventListener('resize', again);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(again);
+    window.addEventListener('load', again);
+  })();
+
+  /* 2. The chat. The visitor taps through it as a customer; the lead lands on the adviser's phone. */
+  (function () {
+    var box = byId('msgs'), inbox = byId('inbox'), again = byId('again'), adviser = byId('adviser');
+    if (!box || !inbox || !again) return;
+    var flow = {
+      start: { bot: 'Hi, thanks for messaging Medcare Solutions. What do you need help with?', opts: [['Medical aid', 'age'], ['Something else', 'other']] },
+      age: { bot: 'Are you 18 or older and living in South Africa?', opts: [['Yes', 'when'], ['No', 'no']] },
+      when: { bot: 'When should an adviser call you?', opts: [['This afternoon', 'done'], ['Tomorrow morning', 'done'], ['WhatsApp me first', 'done']] }
+    };
+    var ADS = {
+      baby: ['maternity cover', 'Baby on the way'],
+      job: ['leaving my company medical aid', 'Leaving your company medical aid'],
+      up: ['my contribution going up', 'Medical aid went up again']
+    };
+    var busy = false, run = 0, current = 'baby';
+    function el(tag, cls, text) { var n = document.createElement(tag); n.className = cls; if (text) n.textContent = text; return n; }
+    function down() { box.scrollTop = box.scrollHeight; }
+    function later(fn, ms) { var mine = run; window.setTimeout(function () { if (mine === run) fn(); }, calm ? 0 : ms); }
+    function say(cls, text) { var m = el('div', 'm ' + cls, text); box.appendChild(m); down(); return m; }
+    function ask(key, into) {
+      var s = flow[key], m = into || say('us', s.bot), t = el('div', 'taps');
+      s.opts.forEach(function (o) {
+        var b = el('button', 'tap', o[0]);
+        b.type = 'button';
+        b.addEventListener('click', function () { pick(t, b, o[0], o[1]); });
+        t.appendChild(b);
+      });
+      m.appendChild(t);
+      down();
+    }
+    function note(html, wait) {
+      var hold = inbox.querySelector('.hold');
+      if (hold) inbox.removeChild(hold);
+      var n = el('div', 'note' + (wait ? ' wait' : ''));
+      n.innerHTML = html;
+      inbox.insertBefore(n, inbox.firstChild);
+      while (inbox.children.length > 3) inbox.removeChild(inbox.lastChild);
+    }
+    function finish(ok, what, how) {
+      box.appendChild(el('div', 'sent' + (ok ? '' : ' no'), ok ? '✓ Sent to your adviser' : 'Not sent to your adviser'));
+      down();
+      if (ok) {
+        note('<span class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.500 7 2.500 7h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><span><b>New lead · ' + what + '</b><small>' + how + '</small><small>From the “' + ADS[current][1] + '” ad</small></span>');
+        if (adviser && !calm) { adviser.classList.remove('ring'); void adviser.offsetWidth; adviser.classList.add('ring'); }
+      } else {
+        note('Filtered out. No wasted call.', true);
+      }
+      again.hidden = false;
+    }
+    function pick(taps, btn, label, next) {
+      if (busy) return;
+      busy = true;
+      box.classList.remove('fresh');
+      Array.prototype.forEach.call(taps.querySelectorAll('button'), function (b) { b.disabled = true; });
+      btn.classList.add('picked');
+      later(function () {
+        say('them', label);
+        later(function () {
+          var dots = el('div', 'm us typing');
+          dots.innerHTML = '<i></i><i></i><i></i>';
+          box.appendChild(dots); down();
+          later(function () {
+            box.removeChild(dots);
+            busy = false;
+            if (next === 'age' || next === 'when') { ask(next); }
+            else if (next === 'done') {
+              var first = label === 'WhatsApp me first';
+              say('us', 'Thanks. A Medcare adviser will ' + (first ? 'WhatsApp you shortly' : 'call you ' + label.toLowerCase()) + '.');
+              finish(true, 'Medical aid', first ? 'WhatsApp first' : 'Call ' + label.toLowerCase());
+            }
+            else if (next === 'other') {
+              say('us', 'No problem. Send us your question and an adviser will reply.');
+              finish(true, 'Something else', 'Reply on WhatsApp');
+            }
+            else {
+              say('us', 'Sorry, we can only help adults living in South Africa.');
+              finish(false);
+            }
+          }, 800);
+        }, 350);
+      }, 200);
+    }
+    function reset(key) {
+      if (key && ADS[key]) current = key;
+      busy = false; run++;
+      box.innerHTML = '';
+      box.classList.add('fresh');
+      again.hidden = true;
+      say('them', 'Hi Medcare, I saw your ad about ' + ADS[current][0]);
+      ask('start');
+      box.scrollTop = 0;
+    }
+    again.addEventListener('click', function () { reset(); });
+    Array.prototype.forEach.call(document.querySelectorAll('.cta[data-ad]'), function (b) {
+      b.addEventListener('click', function () {
+        reset(b.getAttribute('data-ad'));
+        var ph = box.closest ? box.closest('.phone') : null;
+        if (ph) ph.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
+      });
+    });
+    var d = new Date(), tm = byId('lock-time'), dy = byId('lock-day');
+    if (tm) tm.textContent = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+    if (dy) { try { dy.textContent = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); } catch (err) {} }
+    reset();
+  })();
+
+  /* 3. Budget slider. Three fixed points (the packages) with straight lines between them.
+        Each dot in the field is one lead; the dots always fill the panel. */
+  (function () {
+    var input = byId('budget'), cv = byId('dots');
+    if (!input) return;
+    var A = [
+      { p: 0, r: 10380, n: 80, lo: 40, hi: 135, name: 'Starter' },
+      { p: 40, r: 25950, n: 170, lo: 85, hi: 300, name: 'Growth' },
+      { p: 100, r: 86500, n: 450, lo: 210, hi: 850, name: 'Full' }
+    ];
+    var marks = Array.prototype.slice.call(document.querySelectorAll('.mark'));
+    var packs = Array.prototype.slice.call(document.querySelectorAll('.pack'));
+    var ctx = cv && cv.getContext ? cv.getContext('2d') : null, W = 0, H = 0, count = 80;
+
+    function money(v) { return 'R' + String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+    function five(v) { return Math.round(v / 5) * 5; }
+    function read(p) {
+      var a = p <= 40 ? A[0] : A[1], b = p <= 40 ? A[1] : A[2], k = (p - a.p) / (b.p - a.p);
+      function mix(key) { return a[key] + (b[key] - a[key]) * k; }
+      var exact = k === 0 ? a : (k === 1 ? b : null);
+      return {
+        r: exact ? exact.r : Math.round(mix('r') / 50) * 50,
+        n: five(mix('n')), lo: five(mix('lo')), hi: five(mix('hi')),
+        name: exact ? exact.name : 'Between ' + a.name + ' and ' + b.name,
+        near: p < 20 ? 0 : (p < 70 ? 40 : 100)
+      };
+    }
+    function size() {
+      if (!ctx) return;
+      W = cv.clientWidth || 300; H = cv.clientHeight || 240;
+      var d = Math.min(window.devicePixelRatio || 1, 2);
+      cv.width = Math.round(W * d); cv.height = Math.round(H * d);
+      ctx.setTransform(d, 0, 0, d, 0, 0);
+    }
+    function paint() {
+      if (!ctx) return;
+      ctx.clearRect(0, 0, W, H);
+      var cols = Math.ceil(Math.sqrt(count * W / H)), rows = Math.ceil(count / cols);
+      var cell = Math.min(W / cols, H / rows), ox = (W - cols * cell) / 2, oy = (H - rows * cell) / 2, r = cell * 0.34;
+      for (var i = 0; i < count; i++) {
+        ctx.beginPath();
+        ctx.arc(ox + (i % cols + 0.5) * cell, oy + (Math.floor(i / cols) + 0.5) * cell, r, 0, 6.2832);
+        ctx.fillStyle = (i * 7919) % 9 === 0 ? '#ffffff' : '#ff7a59';
+        ctx.fill();
+      }
+    }
+    function show() {
+      var p = parseInt(input.value, 10) || 0, v = read(p);
+      input.style.setProperty('--fill', p + '%');
+      byId('out-n').textContent = v.n;
+      byId('out-r').textContent = money(v.r);
+      byId('out-name').textContent = v.name;
+      byId('out-day').textContent = Math.round(v.n / 22);
+      byId('out-range').textContent = 'Could land between ' + v.lo + ' and ' + v.hi;
+      var staff = byId('out-staff');
+      staff.hidden = v.n < 120;
+      staff.textContent = v.n < 300 ? 'Needs one person mostly on the phone' : 'Needs two people on the phone';
+      marks.forEach(function (m) { m.classList.toggle('on', parseInt(m.getAttribute('data-p'), 10) === v.near); });
+      packs.forEach(function (c) { c.classList.toggle('on', parseInt(c.getAttribute('data-at'), 10) === v.near); });
+      count = v.n;
+      paint();
+    }
+    input.addEventListener('input', show);
+    marks.forEach(function (m) { m.addEventListener('click', function () { input.value = m.getAttribute('data-p'); show(); }); });
+    size(); show();
+    var timer;
+    window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(function () { size(); paint(); }, 150); });
+  })();
+
+  /* 4. Package cards lean toward the pointer. Desktop pointers only. */
+  (function () {
+    if (calm || !window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.pack'), function (card) {
+      card.addEventListener('pointermove', function (e) {
+        var b = card.getBoundingClientRect();
+        var px = (e.clientX - b.left) / b.width, py = (e.clientY - b.top) / b.height;
+        card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+        card.style.transform = 'perspective(1100px) rotateX(' + ((0.5 - py) * 5).toFixed(2) + 'deg) rotateY(' + ((px - 0.5) * 6).toFixed(2) + 'deg) translateY(-6px)';
+      });
+      card.addEventListener('pointerleave', function () { card.style.transform = ''; });
+    });
+  })();
+})();
+</script>
+</body>
+</html>
