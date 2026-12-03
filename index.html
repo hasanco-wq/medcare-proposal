@@ -487,7 +487,7 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
         </ul>
         <div class="hubcol">
           <div class="hub" id="hub"><img src="assets/medcare-logo-white.png" width="566" height="274" alt="Medcare Solutions"></div>
-          <div class="hubnote" aria-live="polite"><b id="hub-b">+70 to 90 a month</b><small id="hub-s">Starter estimate</small></div>
+          <div class="hubnote" aria-live="polite"><b id="hub-b">+65 to 85 a month</b><small id="hub-s">Starter estimate</small></div>
         </div>
       </div>
       <p class="verdict"><b id="verdict-b">Four more sources, and they're yours.</b> <span id="verdict-s">What the insurer sends still comes in.</span></p>
@@ -671,12 +671,12 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
         <button class="mark" type="button" data-p="100">Full</button>
       </div>
       <div class="out" aria-live="polite">
-        <span class="big" id="out-n">80</span>
+        <span class="big" id="out-n">75</span>
         <span class="cap">leads a month <em>estimate</em></span>
         <ul class="facts">
           <li><b id="out-r">R10,380</b> a month &middot; <span id="out-name">Starter</span></li>
-          <li>About <b id="out-day">4</b> new people every working day</li>
-          <li id="out-range">Could land between 40 and 135</li>
+          <li>About <b id="out-day">3</b> new people every working day</li>
+          <li id="out-range">Could land between 35 and 135</li>
           <li id="out-staff" hidden></li>
         </ul>
       </div>
@@ -692,7 +692,7 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
     <article class="pack on" data-at="0">
       <span class="shine" aria-hidden="true"></span>
       <h3>Starter <span>Start here</span></h3>
-      <span class="num">70&ndash;90</span>
+      <span class="num">65&ndash;85</span>
       <span class="unit">leads a month <em>estimate</em></span>
       <p class="price">R10,380 <span>a month</span></p>
       <ul>
@@ -729,7 +729,7 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
     <article class="pack" data-at="100">
       <span class="shine" aria-hidden="true"></span>
       <h3>Full</h3>
-      <span class="num">450</span>
+      <span class="num">400&ndash;500</span>
       <span class="unit">leads a month <em>estimate</em></span>
       <p class="price">R86,500 <span>a month</span></p>
       <p class="plus">Everything in Growth, plus</p>
@@ -744,7 +744,7 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
 
   </div>
 
-  <p class="straight"><b>These are estimates, not promises.</b> Starter assumes about 300 clients already on your books. Three months of running shows the real number. Growth needs one person mostly on the phone. Full needs two.</p>
+  <p class="straight"><b>These are estimates, not promises.</b> Starter assumes about 300 clients already on your books. Three months of running shows the real number. Full is the least certain, because it includes two tests. Growth needs one person mostly on the phone. Full needs two.</p>
 
   <!-- ============ a new front door ============ -->
   <section class="block" id="site" aria-label="A new homepage">
@@ -846,7 +846,7 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
     var paths = [], W = 0, H = 0, mode = 'own', touched = false, running = false, seen = false, last = 0, clock = 0;
     var words = {
       today: ['As many as they send', '', 'One source, and it isn\'t yours.', 'When they send less, you speak to fewer people.'],
-      own: ['+70 to 90 a month', 'Starter estimate', 'Four more sources, and they\'re yours.', 'What the insurer sends still comes in.']
+      own: ['+65 to 85 a month', 'Starter estimate', 'Four more sources, and they\'re yours.', 'What the insurer sends still comes in.']
     };
 
     function measure() {
@@ -1070,13 +1070,13 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
     var input = byId('budget'), cv = byId('dots');
     if (!input) return;
     var A = [
-      { p: 0, r: 10380, n: 80, lo: 40, hi: 135, name: 'Starter' },
+      { p: 0, r: 10380, n: 75, lo: 35, hi: 135, name: 'Starter' },
       { p: 40, r: 25950, n: 170, lo: 85, hi: 300, name: 'Growth' },
       { p: 100, r: 86500, n: 450, lo: 210, hi: 850, name: 'Full' }
     ];
     var marks = Array.prototype.slice.call(document.querySelectorAll('.mark'));
     var packs = Array.prototype.slice.call(document.querySelectorAll('.pack'));
-    var ctx = cv && cv.getContext ? cv.getContext('2d') : null, W = 0, H = 0, count = 80;
+    var ctx = cv && cv.getContext ? cv.getContext('2d') : null, W = 0, H = 0, count = 75;
 
     function money(v) { return 'R' + String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
     function five(v) { return Math.round(v / 5) * 5; }
