@@ -397,6 +397,27 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
   .btn.small { padding: 0.55rem 0.95rem; font-size: 0.86rem; }
   .next { padding: 1.9rem 1.3rem; border-radius: 1.75rem; }
 }
+.grp { margin-top: 5rem; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; align-items: center; }
+.grp .ticks { flex-direction: column; gap: 0.75rem; }
+.gcs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+.gc { background: var(--card); border: 1px solid var(--line); border-radius: 1.5rem; overflow: hidden; box-shadow: 0 1.4rem 2.6rem -1.6rem rgba(15, 29, 51, 0.4); min-width: 0; }
+.gc:nth-child(2) { margin-top: 2.75rem; }
+.gc-top { display: flex; align-items: center; gap: 0.7rem; padding: 0.8rem 1rem; background: var(--night); color: #ffffff; }
+.gc-av { width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--blue); display: grid; place-items: center; font-weight: 800; font-size: 0.82rem; flex: none; }
+.gc-top b { display: block; font-size: 0.98rem; line-height: 1.2; }
+.gc-top small { display: block; color: #a9b9d1; font-size: 0.8rem; }
+.gc-body { background: #efe7db; padding: 0.9rem 0.8rem; display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.9rem; line-height: 1.4; }
+.gc-body .m { max-width: 92%; }
+.gw { display: block; margin-bottom: 0.1rem; font-size: 0.78rem; font-weight: 700; color: var(--blue); }
+.gw.c { color: var(--coral-deep); }
+.fwd { display: block; margin-bottom: 0.15rem; font-size: 0.76rem; font-style: italic; color: var(--soft); }
+.lk { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.5rem; padding: 0.55rem 0.65rem; border-radius: 0.7rem; background: #eef3fb; border-left: 3px solid var(--blue); }
+.lk img { width: 3.4rem; flex: none; }
+.lk b { display: block; font-size: 0.86rem; line-height: 1.25; color: var(--blue-deep); }
+.lk small { display: block; font-size: 0.76rem; color: var(--soft); }
+.gc > p { margin: 0; padding: 0.85rem 1rem 1rem; font-size: 0.92rem; color: var(--soft); }
+@media (max-width: 64rem) { .grp { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
+@media (max-width: 46rem) { .gcs { grid-template-columns: minmax(0, 1fr); } .gc:nth-child(2) { margin-top: 0; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hot path, .m, .sent, .note, .try i, .typing i, .phone.ring, .msgs.fresh .tap { animation: none; }
@@ -448,8 +469,8 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
         <canvas id="pipes-cv" aria-hidden="true"></canvas>
         <ul class="srcs" aria-label="Where leads come from">
           <li class="src theirs"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg></span>One insurer</li>
-          <li class="src own"><span class="ic" aria-hidden="true">f</span>Facebook ads</li>
-          <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/></svg></span>Instagram ads</li>
+          <li class="src own"><span class="ic" aria-hidden="true">f</span>Facebook and Instagram ads</li>
+          <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.500a8 8 0 0 1-11.800 7L4 20l1.500-4.200A8 8 0 1 1 20 11.500z"/></svg></span>WhatsApp groups</li>
           <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>Google and reviews</li>
           <li class="src own"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.700 6 6"/><path d="M16 5.200a3.200 3.200 0 0 1 0 5.800"/><path d="M18 14.500c1.800.900 3 2.800 3 5.500"/></svg></span>Past clients</li>
         </ul>
@@ -552,6 +573,42 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
     </div>
   </section>
 
+  <!-- ============ WhatsApp groups ============ -->
+  <section class="grp" id="groups" aria-label="WhatsApp groups">
+    <div>
+      <h2>Into the WhatsApp groups people trust</h2>
+      <p class="lede">School parents, church, stokvel, the street group. A message there comes from someone they know, so it gets read.</p>
+      <ul class="ticks">
+        <li>The group's admin posts it, never Medcare</li>
+        <li>Nobody is added to a group</li>
+        <li>Anyone who taps lands in the same chat as the ads</li>
+      </ul>
+    </div>
+    <div class="gcs">
+      <article class="gc">
+        <div class="gc-top"><span class="gc-av" aria-hidden="true">G4</span><div><b>Grade 4 Parents</b><small>86 members</small></div></div>
+        <div class="gc-body">
+          <div class="m us"><span class="gw">Thandi &middot; admin</span>Medical aid increases for next year are out. Medcare Solutions will check your plan against the others. It's free.
+            <span class="lk"><img src="assets/medcare-logo-dark.png" width="566" height="302" alt=""><span><b>Chat to Medcare on WhatsApp</b><small>Authorised FSP 52267</small></span></span>
+          </div>
+          <div class="m us"><span class="gw c">Sipho</span>Thanks, ours went up again. Just messaged them.</div>
+          <div class="m them">Doing it now.</div>
+        </div>
+        <p>Posted by the admin, with a link that opens the chat.</p>
+      </article>
+      <article class="gc">
+        <div class="gc-top"><span class="gc-av" aria-hidden="true">F</span><div><b>Family</b><small>12 members</small></div></div>
+        <div class="gc-body">
+          <div class="m us"><span class="gw">Lerato</span><span class="fwd">Forwarded</span>Medcare sorted out my medical aid when I changed jobs. Tap here and they'll call you.
+            <span class="lk"><img src="assets/medcare-logo-dark.png" width="566" height="302" alt=""><span><b>Chat to Medcare on WhatsApp</b><small>Authorised FSP 52267</small></span></span>
+          </div>
+          <div class="m us"><span class="gw c">Ma</span>Send it to your brother too.</div>
+        </div>
+        <p>Every client gets a message they can forward in one tap.</p>
+      </article>
+    </div>
+  </section>
+
   <!-- ============ people who already know Medcare ============ -->
   <section class="block" id="known" aria-label="People who already know Medcare">
     <h2>And the people who already know you</h2>
@@ -632,6 +689,7 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
         <li>WhatsApp auto-reply that takes their details</li>
         <li>Every lead sent to your phone straight away</li>
         <li>5 ads to start, new ones every month</li>
+        <li>Posts in WhatsApp groups, through their admins</li>
         <li>Messages to past clients and old enquiries</li>
         <li>Google listing fixed, reviews chased</li>
         <li>Weekly report</li>
@@ -663,7 +721,6 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
         <li>Google ads</li>
         <li>TikTok ads</li>
         <li>Ads that chase up people who looked but didn't message</li>
-        <li>Community radio and the local paper</li>
       </ul>
     </article>
 
