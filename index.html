@@ -416,6 +416,17 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
 .lk b { display: block; font-size: 0.86rem; line-height: 1.25; color: var(--blue-deep); }
 .lk small { display: block; font-size: 0.76rem; color: var(--soft); }
 .gc > p { margin: 0; padding: 0.85rem 1rem 1rem; font-size: 0.92rem; color: var(--soft); }
+.st-view { background: radial-gradient(18rem 14rem at 100% 0%, rgba(14, 98, 186, 0.9), rgba(14, 98, 186, 0) 70%), var(--night); color: #ffffff; padding: 0.9rem 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.8rem; min-height: 17.5rem; }
+.st-bar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.25rem; }
+.st-bar i { height: 0.18rem; border-radius: 1rem; background: rgba(255, 255, 255, 0.35); }
+.st-bar i:first-child { background: #ffffff; }
+.st-who { display: flex; align-items: center; gap: 0.6rem; }
+.st-who b { display: block; font-size: 0.92rem; line-height: 1.2; }
+.st-who small { display: block; color: #a9b9d1; font-size: 0.78rem; }
+.st .gc-av { background: #ffffff; color: var(--blue-deep); }
+.st-msg { margin: auto 0 0; font-family: var(--display); font-weight: 800; font-size: 1.6rem; line-height: 1.08; letter-spacing: -0.02em; }
+.st-sub { margin: 0; color: #dbe6f5; font-size: 0.95rem; }
+.st-reply { margin-top: 0.3rem; padding: 0.5rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.4); text-align: center; font-weight: 700; font-size: 0.88rem; }
 @media (max-width: 64rem) { .grp { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
 @media (max-width: 46rem) { .gcs { grid-template-columns: minmax(0, 1fr); } .gc:nth-child(2) { margin-top: 0; } }
 @media (prefers-reduced-motion: reduce) {
@@ -577,34 +588,34 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
   <section class="grp" id="groups" aria-label="WhatsApp groups">
     <div>
       <h2>Into the WhatsApp groups people trust</h2>
-      <p class="lede">School parents, church, stokvel, the street group. A message there comes from someone they know, so it gets read.</p>
+      <p class="lede">School parents, church, stokvel, family. No business gets into those groups. The people in them do.</p>
       <ul class="ticks">
-        <li>The group's admin posts it, never Medcare</li>
-        <li>Nobody is added to a group</li>
-        <li>Anyone who taps lands in the same chat as the ads</li>
+        <li>A message every happy client can forward</li>
+        <li>A tracked link, so you see where each lead came from</li>
+        <li>Three Status posts a week from your number</li>
       </ul>
     </div>
     <div class="gcs">
       <article class="gc">
         <div class="gc-top"><span class="gc-av" aria-hidden="true">G4</span><div><b>Grade 4 Parents</b><small>86 members</small></div></div>
         <div class="gc-body">
-          <div class="m us"><span class="gw">Thandi &middot; admin</span>Medical aid increases for next year are out. Medcare Solutions will check your plan against the others. It's free.
+          <div class="m us"><span class="gw">Thandi</span><span class="fwd">Forwarded</span>Medcare sorted out my medical aid when I changed jobs. Tap here and they'll call you.
             <span class="lk"><img src="assets/medcare-logo-dark.png" width="566" height="302" alt=""><span><b>Chat to Medcare on WhatsApp</b><small>Authorised FSP 52267</small></span></span>
           </div>
           <div class="m us"><span class="gw c">Sipho</span>Thanks, ours went up again. Just messaged them.</div>
           <div class="m them">Doing it now.</div>
         </div>
-        <p>Posted by the admin, with a link that opens the chat.</p>
+        <p>Your client forwards it. Whoever taps lands in the same chat as the ads.</p>
       </article>
-      <article class="gc">
-        <div class="gc-top"><span class="gc-av" aria-hidden="true">F</span><div><b>Family</b><small>12 members</small></div></div>
-        <div class="gc-body">
-          <div class="m us"><span class="gw">Lerato</span><span class="fwd">Forwarded</span>Medcare sorted out my medical aid when I changed jobs. Tap here and they'll call you.
-            <span class="lk"><img src="assets/medcare-logo-dark.png" width="566" height="302" alt=""><span><b>Chat to Medcare on WhatsApp</b><small>Authorised FSP 52267</small></span></span>
-          </div>
-          <div class="m us"><span class="gw c">Ma</span>Send it to your brother too.</div>
+      <article class="gc st">
+        <div class="st-view">
+          <div class="st-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="st-who"><span class="gc-av" aria-hidden="true">M</span><div><b>Medcare Solutions</b><small>Status &middot; 2 hours ago</small></div></div>
+          <p class="st-msg">2027 medical aid increases are out.</p>
+          <p class="st-sub">Want yours checked against the others? It's free.</p>
+          <span class="st-reply" aria-hidden="true">Reply</span>
         </div>
-        <p>Every client gets a message they can forward in one tap.</p>
+        <p>Seen by everyone who saved your number. The chat asks every lead to save it.</p>
       </article>
     </div>
   </section>
@@ -685,13 +696,16 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
       <span class="unit">leads a month <em>estimate</em></span>
       <p class="price">R10,380 <span>a month</span></p>
       <ul>
-        <li>Ads on Facebook and Instagram</li>
-        <li>WhatsApp auto-reply that takes their details</li>
+        <li>Ads on Facebook and Instagram that open WhatsApp</li>
+        <li>8 new ads every month, in picture and video</li>
+        <li>WhatsApp chat that takes their details</li>
         <li>Every lead sent to your phone straight away</li>
-        <li>5 ads to start, new ones every month</li>
-        <li>Posts in WhatsApp groups, through their admins</li>
+        <li>A reminder to people who stop halfway</li>
+        <li>Facebook learns from every finished chat</li>
+        <li>A message clients can forward to their groups</li>
+        <li>Three WhatsApp Status posts a week</li>
         <li>Messages to past clients and old enquiries</li>
-        <li>Google listing fixed, reviews chased</li>
+        <li>Google profile and reviews looked after</li>
         <li>Weekly report</li>
       </ul>
     </article>
@@ -704,9 +718,11 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
       <p class="price">R25,950 <span>a month</span></p>
       <p class="plus">Everything in Starter, plus</p>
       <ul>
-        <li>Video ads</li>
+        <li>15 new ads every month</li>
+        <li>A quick form inside WhatsApp, tested against the chat</li>
+        <li>An &ldquo;Is my increase too high?&rdquo; checker</li>
+        <li>Two question-and-answer pages a month, so Google and AI tools find you</li>
         <li>A second product advertised, if your licence covers it</li>
-        <li>Ads in a second language, if your team speaks it</li>
       </ul>
     </article>
 
@@ -718,9 +734,11 @@ button.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; 
       <p class="price">R86,500 <span>a month</span></p>
       <p class="plus">Everything in Growth, plus</p>
       <ul>
-        <li>Google ads</li>
-        <li>TikTok ads</li>
-        <li>Ads that chase up people who looked but didn't message</li>
+        <li>30 new ads every month</li>
+        <li>An 8-week TikTok test</li>
+        <li>A capped Google search test</li>
+        <li>Monthly check of what ChatGPT and Google&rsquo;s AI say about you</li>
+        <li>Which leads became clients, fed back to Facebook</li>
       </ul>
     </article>
 
